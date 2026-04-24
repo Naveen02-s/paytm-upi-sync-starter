@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Paytm UPI Sync</string>
+    <string name="notification_listener_label">Paytm payment listener</string>
+</resources>
+
